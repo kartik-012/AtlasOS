@@ -21,7 +21,7 @@ logger = get_logger(__name__)
 
 class EntityGraphService:
     """
-    Service for extracting knowledge graph triples and updating entity mesh.
+    Service for extracting Subject-Predicate-Object triples and updating the entity mesh.
     """
 
     def __init__(self, session: AsyncSession) -> None:
