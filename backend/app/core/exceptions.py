@@ -19,7 +19,7 @@ Design decisions:
     without exposing it in user-facing error messages.
 
 Usage in FastAPI:
-  A global exception handler (implemented in Phase 2) will catch
+  A global exception handler (implemented in API middleware) will catch
   AtlasOSError subclasses and return a standardized JSON error response:
   {
       "error": {"code": "ATLAS_NOT_FOUND", "message": "..."},
