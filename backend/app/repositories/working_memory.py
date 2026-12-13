@@ -25,7 +25,7 @@ logger = get_logger(__name__)
 
 class WorkingMemoryRepository:
     """
-    Repository for interacting with Redis for Working Memory.
+    Repository for interacting with Redis for ephemeral Working Memory state.
     """
 
     def __init__(self) -> None:
