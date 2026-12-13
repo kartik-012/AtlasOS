@@ -26,7 +26,7 @@ logger = get_logger(__name__)
 
 class ContradictionService:
     """
-    Service for detecting and resolving semantic contradictions.
+    Service for detecting and resolving semantic contradictions via NLI.
     """
 
     def __init__(
