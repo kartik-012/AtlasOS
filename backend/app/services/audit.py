@@ -22,7 +22,7 @@ logger = get_logger(__name__)
 
 
 class AuditService:
-    """Service for recording immutable audit log entries."""
+    """Service for recording immutable, append-only audit log entries."""
 
     def __init__(self, session: AsyncSession) -> None:
         self._session = session
