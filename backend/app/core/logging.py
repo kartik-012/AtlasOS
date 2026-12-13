@@ -28,6 +28,7 @@ class StdlibLoggerWrapper:
         self._context = context or {}
 
     def bind(self, **kwargs: Any) -> StdlibLoggerWrapper:
+        """Return a new logger wrapper with additional bound context fields."""
         new_ctx = {**self._context, **kwargs}
         return StdlibLoggerWrapper(self._logger, new_ctx)
 
