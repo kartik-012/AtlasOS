@@ -1,5 +1,8 @@
 """
 AtlasOS Celery Application Instance.
+
+Configures background task execution, Redis broker/result backend, and
+periodic Celery Beat schedules.
 """
 
 from celery import Celery
