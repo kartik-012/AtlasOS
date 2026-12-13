@@ -12,7 +12,7 @@ from abc import ABC, abstractmethod
 
 class EmbeddingProvider(ABC):
     """
-    Abstract base class for embedding generation providers.
+    Abstract base class for dense vector embedding generation providers.
     """
 
     @abstractmethod
