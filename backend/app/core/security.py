@@ -21,6 +21,7 @@ Security invariants:
   - Plaintext API keys are NEVER logged or stored after initial generation.
   - JWT secret keys MUST be rotated via environment variables, not hardcoded.
   - All token expiry checks use UTC to prevent timezone-related bypasses.
+  - Password verification uses constant-time comparison via bcrypt.
 """
 
 from __future__ import annotations
