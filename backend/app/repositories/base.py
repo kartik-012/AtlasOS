@@ -37,7 +37,7 @@ ModelT = TypeVar("ModelT", bound=Base)
 
 class BaseRepository(Generic[ModelT]):
     """
-    Generic CRUD repository for SQLAlchemy models.
+    Generic async CRUD repository for SQLAlchemy models.
 
     Subclasses set `model_class` to bind operations to a specific table.
     """
