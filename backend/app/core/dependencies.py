@@ -9,7 +9,7 @@ Dependency chain:
   1. get_db_session() → AsyncSession (from core.database)
   2. get_current_user() → User (validates JWT from Authorization header)
   3. get_current_active_user() → User (additionally checks is_active)
-  4. get_tenant_context() → TenantContext (extracts tenant_id from JWT claims)
+  4. get_tenant_context() → TenantContext (extracts tenant_id from JWT claims or API key)
   5. require_role() → Callable dependency factory for RBAC
 
 The TenantContext dataclass carries the resolved tenant_id, user_id,
