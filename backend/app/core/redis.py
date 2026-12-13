@@ -7,7 +7,7 @@ key namespace for all Redis operations.
 Redis serves four distinct roles in AtlasOS:
   1. Working Memory Store: Short-lived agent task state (Hash, 2h TTL).
   2. Session Cache: Console session data cache (String/JSON, 30min TTL).
-  3. Rate Limiting: Per-API-key request counters (String/Counter, 90s TTL).
+  3. Rate Limiting: Per-API-key sliding window request counters.
   4. Celery Broker/Backend: Task message queue and result store.
 
 Design decisions:
