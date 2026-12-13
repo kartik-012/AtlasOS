@@ -23,7 +23,7 @@ if TYPE_CHECKING:
 
 class EntityNode(UUIDPrimaryKeyMixin, TenantScopedMixin, TimestampMixin, Base):
     """
-    Named Entity Node in the Knowledge Graph Mesh.
+    Named Entity Node in the Knowledge Graph Mesh, uniquely scoped by tenant and user.
     """
 
     __tablename__ = "entity_nodes"
