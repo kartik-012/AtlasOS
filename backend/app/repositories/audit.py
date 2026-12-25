@@ -34,7 +34,7 @@ class AuditLogRepository:
     Append-only repository for the audit_log table.
 
     Intentionally does NOT extend BaseRepository because audit logs
-    do not support update or delete operations.
+    do not support update or delete operations due to immutability triggers.
     """
 
     def __init__(self, session: AsyncSession) -> None:
