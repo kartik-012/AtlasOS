@@ -20,7 +20,7 @@ if TYPE_CHECKING:
 
 
 class ApiKeyRepository(BaseRepository[ApiKey]):
-    """Repository for API key CRUD operations."""
+    """Repository for tenant-scoped API key CRUD operations."""
 
     model_class = ApiKey
 
