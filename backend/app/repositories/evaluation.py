@@ -14,6 +14,8 @@ if TYPE_CHECKING:
 
 
 class EvaluationRunRepository(BaseRepository[EvaluationRun]):
+    """Repository for managing and querying tenant evaluation runs."""
+
     def __init__(self, session: AsyncSession) -> None:
         super().__init__(model=EvaluationRun, session=session)  # type: ignore
 
