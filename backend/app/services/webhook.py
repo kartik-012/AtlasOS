@@ -17,7 +17,7 @@ logger = get_logger(__name__)
 
 
 class WebhookService:
-    """Service for managing webhooks."""
+    """Service for registering, updating, and managing outbound webhooks."""
 
     def __init__(self, session: AsyncSession) -> None:
         self._session = session
