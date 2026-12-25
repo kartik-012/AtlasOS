@@ -13,9 +13,9 @@ Design decisions:
     for CSRF protection is generated and verified here.
   - Token exchange and user info retrieval are provider-specific
     because Google and GitHub use different endpoints and response formats.
-  - Encrypted token storage: OAuth tokens are encrypted before storage.
-    For Phase 2, we use a simple approach; production should use a
-    dedicated secrets manager (Vault, AWS Secrets Manager).
+  - Encrypted token storage: OAuth tokens are encrypted before persistence.
+    Production deployments should integrate a dedicated secrets manager
+    (e.g., Vault or AWS Secrets Manager).
 """
 
 from __future__ import annotations
