@@ -21,7 +21,7 @@ if TYPE_CHECKING:
 
 
 class EpisodicMemoryRepository(BaseRepository[EpisodicMemory]):
-    """Repository for Episodic Memories."""
+    """Repository for tenant-scoped Episodic Memories."""
 
     def __init__(self, session: AsyncSession) -> None:
         super().__init__(model=EpisodicMemory, session=session)  # type: ignore
