@@ -25,7 +25,7 @@ logger = structlog.get_logger(__name__)
 
 
 def get_sync_session() -> Session:
-    """Returns a synchronous database session for Celery workers."""
+    """Create and return a synchronous SQLAlchemy session for Celery worker tasks."""
     settings = get_settings()
     engine = create_engine(settings.DATABASE_URL_SYNC)
     SessionLocal = sessionmaker(bind=engine)
