@@ -25,7 +25,7 @@ if TYPE_CHECKING:
 
 
 class UserRepository(BaseRepository[User]):
-    """Repository for User CRUD and lookup operations."""
+    """Repository for global User CRUD and email lookup operations."""
 
     model_class = User
 
