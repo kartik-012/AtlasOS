@@ -21,7 +21,7 @@ if TYPE_CHECKING:
 
 class EntityGraphRepository(BaseRepository[EntityNode]):
     """
-    Repository for managing Knowledge Graph entity nodes and relationships.
+    Repository for managing Knowledge Graph entity nodes and directed relationships.
     """
 
     model_class = EntityNode
