@@ -24,7 +24,7 @@ if TYPE_CHECKING:
 
 
 class TenantRepository(BaseRepository[Tenant]):
-    """Repository for Tenant CRUD operations."""
+    """Repository for Tenant workspace CRUD and slug lookup operations."""
 
     model_class = Tenant
 
