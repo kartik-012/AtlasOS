@@ -1,5 +1,5 @@
 """
-Celery Beat Schedule configuration for AtlasOS.
+Celery Beat Schedule configuration for AtlasOS periodic background tasks (UTC).
 """
 
 from celery.schedules import crontab
