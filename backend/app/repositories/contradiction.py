@@ -14,7 +14,7 @@ if TYPE_CHECKING:
 
 
 class ContradictionRepository(BaseRepository[ContradictionLog]):
-    """Repository for managing contradictions."""
+    """Repository for managing and querying NLI contradiction logs."""
 
     def __init__(self, session: AsyncSession) -> None:
         super().__init__(model=ContradictionLog, session=session)  # type: ignore
