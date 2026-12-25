@@ -16,7 +16,7 @@ logger = get_logger(__name__)
 
 
 class EvaluationService:
-    """Service for managing evaluation runs."""
+    """Service for triggering, listing, and inspecting evaluation runs."""
 
     def __init__(self, session: AsyncSession) -> None:
         self._session = session
