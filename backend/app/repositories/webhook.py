@@ -14,6 +14,8 @@ if TYPE_CHECKING:
 
 
 class WebhookRepository(BaseRepository[Webhook]):
+    """Repository for managing outbound webhook configurations."""
+
     def __init__(self, session: AsyncSession) -> None:
         super().__init__(model=Webhook, session=session)  # type: ignore
 
