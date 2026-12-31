@@ -12,7 +12,7 @@ if TYPE_CHECKING:
 
 
 class EvaluationMetricResponse(AtlasBaseSchema):
-    """Schema for evaluation metric response."""
+    """Schema for individual evaluation run metric measurement response."""
 
     id: UUID
     metric_name: str
