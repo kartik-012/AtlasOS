@@ -22,7 +22,7 @@ if TYPE_CHECKING:
 
 
 class TenantCreateRequest(AtlasBaseSchema):
-    """Schema for creating a new tenant workspace."""
+    """Schema for creating a new isolated tenant workspace."""
 
     name: str = Field(
         ...,
