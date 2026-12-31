@@ -12,7 +12,7 @@ if TYPE_CHECKING:
 
 
 class ContradictionResponse(AtlasBaseSchema):
-    """Schema for contradiction response."""
+    """Schema for detected NLI contradiction log response."""
 
     id: UUID
     tenant_id: UUID
