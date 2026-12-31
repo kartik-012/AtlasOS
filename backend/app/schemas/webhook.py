@@ -12,7 +12,7 @@ if TYPE_CHECKING:
 
 
 class WebhookCreateRequest(BaseModel):
-    """Schema for creating a new webhook."""
+    """Schema for registering a new outbound webhook subscription."""
 
     url: HttpUrl = Field(..., description="The endpoint URL for the webhook")
     events: list[str] = Field(..., description="List of events to subscribe to")
