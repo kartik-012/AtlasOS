@@ -34,7 +34,7 @@ if TYPE_CHECKING:
 
 
 class UserRegisterRequest(AtlasBaseSchema):
-    """Schema for new user registration via email/password."""
+    """Schema for new user registration via email and password credentials."""
 
     email: EmailStr = Field(
         ...,
