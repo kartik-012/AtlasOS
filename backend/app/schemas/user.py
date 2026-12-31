@@ -19,7 +19,7 @@ if TYPE_CHECKING:
 
 
 class UserResponse(AtlasBaseSchema):
-    """User profile data returned in API responses."""
+    """Console user profile data returned in API responses."""
 
     id: uuid.UUID
     email: EmailStr
