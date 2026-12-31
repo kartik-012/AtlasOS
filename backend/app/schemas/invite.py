@@ -19,7 +19,7 @@ if TYPE_CHECKING:
 
 
 class InviteCreateRequest(AtlasBaseSchema):
-    """Schema for inviting a new member to a tenant."""
+    """Schema for inviting a new team member to a tenant workspace."""
 
     email: EmailStr = Field(
         ...,
