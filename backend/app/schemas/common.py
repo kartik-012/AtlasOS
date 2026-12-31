@@ -37,7 +37,7 @@ class AtlasBaseSchema(BaseModel):
 
 
 class TimestampSchema(AtlasBaseSchema):
-    """Mixin for schemas that include created_at/updated_at timestamps."""
+    """Mixin for schemas that include created_at and updated_at timestamps."""
 
     created_at: datetime
     updated_at: datetime
