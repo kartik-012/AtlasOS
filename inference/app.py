@@ -4,7 +4,7 @@ AtlasOS AI Inference Microservice
 Production-grade FastAPI microservice serving:
   - /v1/embeddings : OpenAI-compatible text embedding via BAAI/bge-large-en-v1.5
   - /v1/nli        : Natural Language Inference via roberta-large-mnli
-  - /health        : Readiness / liveness probe
+  - /health        : Readiness / liveness probe returning loaded model status
 """
 
 import logging
