@@ -8,7 +8,7 @@ from pydantic import BaseModel, Field
 
 
 class WorkingMemoryState(BaseModel):
-    """Schema for updating working memory."""
+    """Schema for updating ephemeral Redis working memory state."""
 
     session_id: str = Field(..., description="The short-term session ID.")
     external_user_id: str = Field(...)
