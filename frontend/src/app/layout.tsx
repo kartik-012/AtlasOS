@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "AtlasOS - Developer Console",
-  description: "Next-generation developer console for AtlasOS",
+  description: "Developer console for managing AtlasOS AI memory workspaces, keys, and evaluations",
 };
 
 export default function RootLayout({
