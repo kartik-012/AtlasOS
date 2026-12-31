@@ -12,7 +12,7 @@ if TYPE_CHECKING:
 
 
 class AuditLogResponse(AtlasBaseSchema):
-    """Schema for audit log response."""
+    """Schema for immutable audit log entry response."""
 
     id: UUID
     tenant_id: UUID
