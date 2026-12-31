@@ -19,7 +19,7 @@ from app.schemas.common import AtlasBaseSchema
 
 
 class EpisodicMemoryCreate(BaseModel):
-    """Payload for writing a new episodic memory."""
+    """Payload for recording a new time-stamped episodic memory."""
 
     external_user_id: str = Field(
         ...,
