@@ -24,6 +24,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 
+/** Primary navigation routes rendered in the developer console sidebar. */
 const routes = [
   {
     label: "Dashboard",
