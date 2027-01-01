@@ -14,7 +14,7 @@ from app.core.config import get_settings
 
 @pytest.mark.asyncio
 async def test_backend_health_endpoint():
-    """Verify the FastAPI backend is up and running."""
+    """Verify the FastAPI backend health check responds cleanly."""
     async with httpx.AsyncClient(base_url="http://localhost:8000") as client:
         try:
             response = await client.get("/health")
