@@ -20,7 +20,7 @@ from app.core.security import (
 
 
 def test_password_hashing():
-    """Test bcrypt password hashing and verification."""
+    """Verify bcrypt password hashing and constant-time verification."""
     password = "SuperSecretPassword123!"
     hashed = hash_password(password)
 
