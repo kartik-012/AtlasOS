@@ -7,6 +7,7 @@ interface TopBarProps {
   onMenuClick: () => void;
 }
 
+/** Sticky top navigation bar with mobile drawer toggle and command palette trigger. */
 export function TopBar({ onMenuClick }: TopBarProps) {
   return (
     <header className="sticky top-0 z-50 w-full glass border-b border-black/[0.06]">
