@@ -7,7 +7,7 @@ import re
 
 
 def extract_heuristic_triples(text: str) -> list[tuple[str, str, str]]:
-    """Extract Subject-Predicate-Object triples using regex rules."""
+    """Extract normalized Subject-Predicate-Object triples using heuristic regex rules."""
     triples: list[tuple[str, str, str]] = []
     patterns = [
         (r"(?i)\b(user|agent|client)\s+(prefers|likes|dislikes|loves|hates)\s+(.+)", 1, 2, 3),
