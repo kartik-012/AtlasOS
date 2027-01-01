@@ -19,7 +19,7 @@ from httpx import Request
 
 @pytest.mark.asyncio
 async def test_embedding_provider_mocked():
-    """Test the HTTPEmbeddingProvider logic with mocked HTTPX."""
+    """Verify HTTPEmbeddingProvider parses embeddings cleanly with mocked HTTPX."""
     provider = HTTPEmbeddingProvider(base_url="http://mock-embedder/v1")
 
     mock_request = Request("POST", "http://mock")
