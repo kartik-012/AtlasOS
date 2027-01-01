@@ -9,6 +9,7 @@ interface WebSocketContextType {
 
 const WebSocketContext = createContext<WebSocketContextType>({ isConnected: false });
 
+/** WebSocket context provider maintaining a real-time event stream connection. */
 export function WebSocketProvider({ children }: { children: React.ReactNode }) {
   const [isConnected, setIsConnected] = useState(false);
   const wsRef = useRef<WebSocket | null>(null);
