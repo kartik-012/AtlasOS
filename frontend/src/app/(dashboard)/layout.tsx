@@ -8,6 +8,7 @@ import { Toaster } from "sonner";
 import { WebSocketProvider } from "@/lib/ws-context";
 import { CommandMenu } from "@/components/command-menu";
 
+/** Authenticated shell layout wrapping dashboard routes with navigation, WebSockets, and command palette. */
 export default function DashboardLayout({
   children,
 }: {
