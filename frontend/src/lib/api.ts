@@ -12,7 +12,7 @@ const api = axios.create({
   withCredentials: true,
 });
 
-// Request interceptor to attach JWT token
+// Request interceptor to attach bearer JWT access token from browser cookies
 api.interceptors.request.use(
   (config) => {
     // We try to get the token from cookies (client-side)
