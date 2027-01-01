@@ -12,7 +12,7 @@
 --               operations at the database level (backup hashing scenarios).
 -- ==============================================================================
 
--- Enable UUID generation support
+-- Enable UUID v4 generation support
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 
 -- Enable cryptographic functions
